@@ -49,7 +49,7 @@ func main() {
 		// Enable "optional" keyword in front of type (e.g. optional string label = 1;)
 		plugin.SupportedFeatures = uint64(pluginpb.CodeGeneratorResponse_FEATURE_PROTO3_OPTIONAL) | uint64(pluginpb.CodeGeneratorResponse_FEATURE_SUPPORTS_EDITIONS)
 		plugin.SupportedEditionsMinimum = descriptorpb.Edition_EDITION_PROTO2
-		plugin.SupportedEditionsMaximum = descriptorpb.Edition_EDITION_2023
+		plugin.SupportedEditionsMaximum = descriptorpb.Edition_EDITION_2024
 		if *conf.OutputMode == "source_relative" {
 			for _, file := range plugin.Files {
 				if !file.Generate {
